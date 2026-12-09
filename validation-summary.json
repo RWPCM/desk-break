@@ -1,0 +1,36 @@
+{
+  "before": {
+    "knees-to-chest-hug": {
+      "max_wrist_to_knee_joint_distance_during_hold_and_rocking_m": 0.1055,
+      "frames_checked": 187,
+      "loop_matrix_max_abs_delta": 0.0
+    },
+    "prone-opposite-lift": {
+      "max_inactive_hand_mesh_ground_gap_m": 0.0937,
+      "frames_checked": 121,
+      "loop_matrix_max_abs_delta": 0.0010828912199940532
+    },
+    "gentle-cobra": {
+      "max_hand_mesh_ground_gap_m": 0.0,
+      "frames_checked": 115,
+      "loop_matrix_max_abs_delta": 1.2576580047607422e-05
+    }
+  },
+  "after": {
+    "knees-to-chest-hug": {
+      "max_wrist_to_knee_joint_distance_during_hold_and_rocking_m": 0.0439,
+      "frames_checked": 187,
+      "loop_matrix_max_abs_delta": 0.0
+    },
+    "prone-opposite-lift": {
+      "max_inactive_hand_mesh_ground_gap_m": 0.0009,
+      "frames_checked": 121,
+      "loop_matrix_max_abs_delta": 0.0007466506212949753
+    },
+    "gentle-cobra": {
+      "max_hand_mesh_ground_gap_m": 0.0,
+      "frames_checked": 115,
+      "loop_matrix_max_abs_delta": 0.0008133053779602051
+    }
+  }
+}
